@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166217971029",
+    "project_id": "pacemaker-hub-e4daa",
+    "storage_bucket": "pacemaker-hub-e4daa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166217971029:android:301bf8ed4c4da05707abdc",
+        "android_client_info": {
+          "package_name": "com.example.pacemaker_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFE4f8f7NoAmpk5uz4LaU91Rh_BkfoRWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

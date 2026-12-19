@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pacemaker-hub-e4daa",
+          "appId": "1:166217971029:android:301bf8ed4c4da05707abdc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pacemaker-hub-e4daa",
+          "configurations": {
+            "android": "1:166217971029:android:301bf8ed4c4da05707abdc",
+            "ios": "1:166217971029:ios:e72ba7b7a96246e607abdc",
+            "macos": "1:166217971029:ios:e72ba7b7a96246e607abdc",
+            "web": "1:166217971029:web:e05ec07285c60eb807abdc",
+            "windows": "1:166217971029:web:83b5c6f3958caaa007abdc"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
